@@ -1,0 +1,35 @@
+{
+  "name": "echobotfront",
+  "version": "1.0.0",
+  "description": "RTC Echo Test Frontend - GitHub Pages部署版本",
+  "main": "index.html",
+  "homepage": "https://bbbikngman.github.io/echobotfront",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bbbikngman/echobotfront.git"
+  },
+  "scripts": {
+    "start": "http-server -p 8080 -c-1",
+    "dev": "http-server -p 8080 -c-1 -o",
+    "build": "echo \"No build step required for static files\"",
+    "deploy": "echo \"Deployment handled by GitHub Actions\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "agora",
+    "rtc",
+    "echo",
+    "audio",
+    "webrtc",
+    "github-pages",
+    "real-time-communication"
+  ],
+  "author": "bbbikngman",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
